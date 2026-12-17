@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Kafka</title>
+<link>https://github.com/kafka-world/kafka-podcast</link>
+<atom:link href="https://kafka-world.github.io/kafka-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+<description>Kafka 的播客：科技、思想与创造的解读。</description>
+<language>zh-cn</language>
+<itunes:author>Kafka</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+<itunes:image href="https://kafka-world.github.io/kafka-podcast/cover.png"/>
+<itunes:category text="Technology"/>
+<item>
+<title>世界模型先要分清世界：JEPA、表征坍塌与 System 0</title>
+<description>本集基于孙俊涵公开分享《JEPA 世界模型：从表征到动作》做二次解读，讨论 INTACT、SADL 与表征坍塌。原分享出处：https://x.com/0xMaxs/status/2132540121157079124</description>
+<pubDate>Thu, 17 Dec 2026 11:28:00 +0800</pubDate>
+<enclosure url="https://kafka-world.github.io/kafka-podcast/episodes/001-jepa-world-model.mp3" length="2806628" type="audio/mpeg"/>
+<guid isPermaLink="false">kafka-podcast-001-jepa-world-model</guid>
+<itunes:duration>00:02:54</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+</channel>
+</rss>
