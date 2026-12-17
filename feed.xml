@@ -14,6 +14,16 @@
       <link>https://github.com/kafka-world/kafka-podcast</link>
     </image>
     <item>
+      <title>Sam Altman 谈 AI 的下一步：a16z 访谈中文音频</title>
+      <description>本期收录 Sam Altman 接受 a16z 访谈《OpenAI CEO on Where AI Takes Us Next》的中文音频，讨论 AI 数学能力、后量子密码学与人类对未来的掌控。原访谈出处：https://www.youtube.com/watch?v=oXqDllZfe5g</description>
+      <enclosure url="https://kafka-world.github.io/kafka-podcast/episodes/001-Sam%20Altman%20a16z%20%E8%AE%BF%E8%B0%88%E4%B8%AD%E6%96%87.mp3" length="22208331" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://kafka-world.github.io/kafka-podcast/episodes/001-Sam%20Altman%20a16z%20%E8%AE%BF%E8%B0%88%E4%B8%AD%E6%96%87.mp3</guid>
+      <pubDate>Thu, 17 Dec 2026 14:20:03 +0800</pubDate>
+      <itunes:duration>00:46:16</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>机器按机器的时间跑，人怎么办：Altman 谈智能上限与新文艺复兴</title>
       <description>本期基于 a16z 公开访谈《OpenAI CEO on Where AI Takes Us Next》做二次解读，聊 Sam Altman 谈的机器速度与社会速度错配、给 AI 智能设上限、数学能力跃升与密码学、智能体群，以及他“更像文艺复兴而非工业革命”的类比。原访谈出处：https://www.youtube.com/watch?v=oXqDllZfe5g</description>
       <enclosure url="https://kafka-world.github.io/kafka-podcast/episodes/002-altman-intelligence-cap.mp3" length="4624100" type="audio/mpeg"/>
