@@ -14,6 +14,16 @@
       <link>https://github.com/kafka-world/kafka-podcast</link>
     </image>
     <item>
+      <title>Elad Gil：2027 年会是关键一年</title>
+      <description>本期内容：Elad Gil 谈为什么 2027 年会是关键一年。</description>
+      <enclosure url="https://kafka-world.github.io/kafka-podcast/episodes/Elad%20Gil%202027%20%E5%B9%B4%E4%BC%9A%E6%98%AF%E5%85%B3%E9%94%AE%E4%B8%80%E5%B9%B4.mp3" length="15431588" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://kafka-world.github.io/kafka-podcast/episodes/Elad%20Gil%202027%20%E5%B9%B4%E4%BC%9A%E6%98%AF%E5%85%B3%E9%94%AE%E4%B8%80%E5%B9%B4.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 15:30:08 +0800</pubDate>
+      <itunes:duration>00:18:21</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Sam Altman 谈 AI 的下一步：a16z 访谈中文音频</title>
       <description>本期收录 Sam Altman 接受 a16z 访谈《OpenAI CEO on Where AI Takes Us Next》的中文音频，讨论 AI 数学能力、后量子密码学与人类对未来的掌控。原访谈出处：https://www.youtube.com/watch?v=oXqDllZfe5g</description>
       <enclosure url="https://kafka-world.github.io/kafka-podcast/episodes/001-Sam%20Altman%20a16z%20%E8%AE%BF%E8%B0%88%E4%B8%AD%E6%96%87.mp3" length="22208331" type="audio/mpeg"/>
